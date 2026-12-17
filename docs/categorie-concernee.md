@@ -1,4 +1,4 @@
-# Nouvelles catégories — Autre
+# Nouvelles catégories consolidées — Autre
 
 Ressources diverses qui ne relèvent d’aucune catégorie dédiée.
 

@@ -1,7 +1,7 @@
 # autre-divers
 
 🟩 **Catégorie :** Autre  
-📁 **Secteur :** Nouvelles catégories — Autre  
+📁 **Secteur :** Nouvelles catégories consolidées — Autre  
 🔗 **Lien :** https://github.com/secouworld/autre-divers
 
 ## Description
@@ -25,7 +25,7 @@ Ressources diverses qui ne relèvent d’aucune catégorie dédiée.
 ## Classement et suivi
 
 - **Catégorie :** Autre
-- **Secteur :** Nouvelles catégories — Autre
+- **Secteur :** Nouvelles catégories consolidées — Autre
 - **Lien :** https://github.com/secouworld/autre-divers
 - **Description :** Ressources diverses qui ne relèvent d’aucune catégorie dédiée.
 
